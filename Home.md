@@ -1,6 +1,6 @@
 Welcome to the 137A wiki!
 
-##첫 번째 시간
+#첫 번째 시간
 
 주제를 결정함
 
