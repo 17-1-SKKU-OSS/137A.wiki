@@ -17,6 +17,8 @@ Welcome to the 137A wiki!
 
 -메뉴얼 등의 파일에서 오탈자를 수정해본다.
 
+-코드의 오류 부분에 대해서 pull-request를 보내본다.
+
 # 수정 부분
 
 ### xe-core에서 고쳐야 할 내용들에 대해서 찾아봄
@@ -36,7 +38,7 @@ Welcome to the 137A wiki!
 
 5. 조금 틀린 부분이 많은 곳의 코드 정리를 해서 pull-request를 하였다.
 
-->아직 pull-request에 대한 응답이 오지 않음.
+ ==>pull-request에 대한 회신은 issue 부분에 추가하였습니다.
 
 
 
